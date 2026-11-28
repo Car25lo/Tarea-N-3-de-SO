@@ -146,7 +146,7 @@ class simDisc{
     }
     void detener( const string &m){
         mot=m;
-        cout << "se detuvo la simulación"<< mot<<endl;
+        cout << "se detuvo la simulación"<< mot << endl;
         act=false;
         cv.notify_all();
 
@@ -169,13 +169,13 @@ class simDisc{
      
     if(dato<1)dato=1;
     if(mec2==indexada){
-        long long ptr=bloq_b/bytes_p;
+        long long ptr=bloq_b/bytes_p - 1; // 1 puntero se reserva para enlazar al siguiente bloque indice
         ind=(dato+ptr-1)/ptr;
     }
     long long n_tot= dato+ ind;
     int lib= libres();
     if(lib<n_tot){
-        detener("espacio insuficiente: se requieren" + to_string(n_tot)+ "bloques de "+ to_string(tam_kb)+ "KB y solo hay " + to_string(lib)+ "Libres.");
+        detener("espacio insuficiente: se requieren " + to_string(n_tot) + " bloques de "+ to_string(tam_kb)+ "KB y solo hay " + to_string(lib)+ "Libres.");
         return false;
 
     }
@@ -325,7 +325,7 @@ class simDisc{
         }
         else{
 
-            long long ptrs=bloq_b/bytes_p;
+            long long ptrs=bloq_b/bytes_p -1; // 1 puntero se reserva para enlazar al siguiente bloque indice 
             blog=pos/bloq_b;
             off=pos%bloq_b;
             fis=a.bloques_dat[blog];
@@ -401,8 +401,8 @@ class simDisc{
         cout<< "Duración total: "<<seg() << endl;
 
         cout << "UTILIZACION DEL DISCO:" <<endl;
-        cout << "capacidad: "<< disc_mb<< " MB con un total de bloques"<< totalbloq << "bloques de "<< bloq_kb<< "kb"<<endl;
-        cout<< "bloques ocupados: "<< ocup<< " / "<< totalbloq<< "con un porcentaje del "<< 100.0 * ocup / totalbloq<< endl;
+        cout << "capacidad: "<< disc_mb<< " MB con un total de bloques "<< totalbloq << "bloques de "<< bloq_kb<< "kb"<<endl;
+        cout<< "bloques ocupados: "<< ocup<< " / "<< totalbloq << "con un porcentaje del "<< 100.0 * ocup / totalbloq<< endl;
         cout<< "Bloques libres: "<<lib<< " y "<<(long long)lib * bloq_kb<<endl;
 
         cout<< "GESTION DE ARCHIVOS: "<<endl;
