@@ -34,7 +34,7 @@ El programa pide por entrada (input) en este orden:
 | Tamaño mínimo de archivo (KB) | entre 1 y el tamaño del disco |
 | Tamaño máximo de archivo (KB) | mayor o igual al mínimo y no mayor que el disco |
 
-* En caso de que algún valor que se haya ingresado sea invalido, el programa retorna un mensaje de error y se debería terminar el programa
+* En caso de que algún valor que se haya ingresado sea invalido, el programa retorna un mensaje de error y se debería terminar el programa.
 
 ## Funcionamiento
 ### Representación del Disco
@@ -66,7 +66,7 @@ Se tiene la variable `B` que indica el tamaño del bloque en bytes, además que 
  **Acceso a una posición lógica**: Cada 5 segundos se elige un archivo de manera aleatoria y una posicion en bytes uniforme dentro del tamaño. El programa muestra la posición, el bloque lógico, el desplazamiento dentro del bloque, el bloque físico encontrado y la cantidad de accesos, junto con la fragmentación externa en ese momento.
 
 ### Fragmentación Externa
-Para calcular la fragmentación externa para la estadística se tiene la siguiente formula 
+Para calcular la fragmentación externa para la estadística se tiene la siguiente formula: 
 
 `fragmentacion externa (%) = 100 * (bloques_libres - mayor_hueco_contiguo) / bloques_libres`  
 * En caso de que no queden bloques libres, tendría un valor de 0. Además se estos se registran en cada creación, acceso y eliminación de archivos, y al final se muestra el valor final, el promedio y el maximo de la fragmentación externa.
