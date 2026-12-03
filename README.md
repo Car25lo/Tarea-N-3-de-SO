@@ -12,6 +12,12 @@ Se nos pide implementar un simulador de asignación de archivos en el almacenami
 
 Los archivos no se crean fisicamente , ya que solo se simula para la ocupacion de los bloques.    
 
+## Video Explicativo
+Se adjunta el video requerido de la Tarea 3:
+
+[![Video Tarea 3 SO ](https://drive.google.com/thumbnail?id=1MUejVoZ0ozf8hdUW5jXWXWYqBCloWYL_&sz=w1000)](https://drive.google.com/file/d/1MUejVoZ0ozf8hdUW5jXWXWYqBCloWYL_/view?usp=drive_link)
+
+
 ## Como Compilar
 En la terminal se debe ingresar el siguiente comando
 ```bash
